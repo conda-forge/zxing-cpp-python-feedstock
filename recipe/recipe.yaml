@@ -1,5 +1,5 @@
 context:
-  version: "3.2.2"
+  version: "3.2.3"
 
 package:
   name: zxing-cpp-python
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://files.pythonhosted.org/packages/source/z/zxing-cpp/zxing_cpp-${{ version }}.tar.gz
-    sha256: bf36676ab13f5c9f084ade185b9bdafd590f7a88eba9f3aec56f1c61483d303f
+    sha256: 040b2f05bef019a802f77279657a0f7e2c667e2f38e65b8963f81500b955fa6b
 
 build:
   number: 0
@@ -32,6 +32,7 @@ requirements:
     - python
     - scikit-build-core >=1.0
     - nanobind >=2.11.0
+    - wheel
     - pip
   run:
     - python
@@ -41,6 +42,7 @@ tests:
       imports:
         - zxingcpp
       pip_check: true
+  - script: run_test.py
 
 about:
   homepage: https://github.com/zxing-cpp/zxing-cpp/
