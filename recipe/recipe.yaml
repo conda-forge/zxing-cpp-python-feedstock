@@ -32,6 +32,7 @@ requirements:
     - python
     - scikit-build-core >=1.0
     - nanobind >=2.11.0
+    - wheel
     - pip
   run:
     - python
@@ -41,6 +42,7 @@ tests:
       imports:
         - zxingcpp
       pip_check: true
+  - script: run_test.py
 
 about:
   homepage: https://github.com/zxing-cpp/zxing-cpp/
